@@ -21,7 +21,7 @@ I come from a different professional background, with experience in business man
 
 I believe in learning step by step, practising regularly and improving through real projects.
 
-🛠️ Technologies & Tools
+
 
 ## 🛠️ Tech Stack
 
